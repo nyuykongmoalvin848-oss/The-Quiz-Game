@@ -1,4 +1,4 @@
-# Quiz Game
+# Quiz Game project
 
 ## Description
 
@@ -17,9 +17,14 @@ This is a simple bash quiz game that asks users questions while tracking their s
 cd THE_QUIZ_GAME
 3. Run the script: ./quiz.sh
 
+### Subcommands
+
+**Practice Mode**: Run ./quiz.sh  to answer questions
+**Highscores**: Run ./quiz.sh highscores to view the top player scores
+
 ## Usage
 
-Answer the questions by typing the number
+Run the main script to start the game. Answer the questions by typing the letter A-D
 
 ## Example
 
