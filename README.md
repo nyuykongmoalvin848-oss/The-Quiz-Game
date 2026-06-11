@@ -6,9 +6,9 @@ This is a simple bash quiz game that asks users questions while tracking their s
 
 ## Features
 
-- Randomized questions
-- 4 answer options per question
-- Score tracking
+-Randomized questions
+-4 answer options per question
+-Score tracking
 
 ## Installation
 
@@ -19,7 +19,7 @@ cd THE_QUIZ_GAME
 
 ### Subcommands
 
-**Practice Mode**: Run ./quiz.sh  to answer questions
+**Practice Mode**: Run ./quiz.sh  
 **Highscores**: Run ./quiz.sh highscores to view the top player scores
 
 ## Usage
@@ -36,7 +36,7 @@ D)6
 
 ## Screenshot
 
-![alt text](<Assets/Images/Screenshot from 2026-04-09 11-43-47.png>)
+![alt text](<Assets/Images/Screenshot from 2026-06-11 12-06-27.png>)
 
 ## Contributing
 
